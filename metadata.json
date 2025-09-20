@@ -1,0 +1,5 @@
+{
+  "name": "React to Salesforce Converter",
+  "description": "An automated tool to analyze a React.js application and generate a comprehensive conversion plan for migrating it to a fully functional Salesforce application, including LWC mappings, object models, and deployment strategies.",
+  "requestFramePermissions": []
+}
